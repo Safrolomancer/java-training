@@ -1,0 +1,18 @@
+Ч# Java build files
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.classpath
+*.project
+*.settings/
+
+# Mac system files
+.DS_Store
+
