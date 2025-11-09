@@ -18,7 +18,7 @@ public class Exercise2
          // add(); //add(num1 , num2 , num3);
           //System.out.print();
           
-          drawStars(3);
+          add(num1, num2, num3);
         }
     
     public static void add(int a, int b, int c) //public static void add( int num11, int num21, int num31)
