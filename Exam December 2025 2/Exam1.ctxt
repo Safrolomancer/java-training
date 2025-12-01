@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=Exam1
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment2.params=dig1\ num
+comment2.target=void\ cube(int,\ int)
+comment3.params=down
+comment3.target=void\ countdown(int)
+numComments=4
