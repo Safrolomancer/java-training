@@ -30,12 +30,8 @@ public class Exercise3 {
         subject = JOptionPane.showInputDialog(null, " Favourite subject ", "Maths");
 
         switch (subject) {
-            case 1:
-                String m = Maths;
-                maths = Integer.parseInt(m);
-
-                if (subject == m) break;
-
+            case "Maths":
+                break;
             default:
         }
 

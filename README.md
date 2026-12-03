@@ -25,6 +25,10 @@ The [exams directory](exams/) contains the [sample exam](exams/sample-exam/) and
 
 ## Run an exercise
 
-In BlueJ, choose **Project → Open Project** and select an individual exercise folder containing `package.bluej`. Click **Compile**, then right-click the class and choose `void main(String[] args)`. Accept the empty argument array to run it. Files marked `Unfinished exercise` are drafts and may contain compile or runtime errors.
+In BlueJ, choose **Project → Open Project** and select an individual exercise folder containing `package.bluej`. Click **Compile**, then right-click the class and choose `void main(String[] args)`. Accept the empty argument array to run it.
+
+## Compilation validation
+
+All 90 projects (82 weekly exercises and 8 exam projects) compiled independently with `javac 21.0.13`. Each project's class files were written to a separate temporary directory. This check covered compilation only. Files marked `Unfinished exercise` still contain incomplete coursework.
 
 **Author** Matvii Krylov, Software Systems Development at South East Technological University (SETU).

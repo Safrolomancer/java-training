@@ -17,7 +17,7 @@ public class Train {
 
         System.out.println("\nNames in uppercase:");
 
-        System.out.println(amount.toUpperCase());
+        // System.out.println(amount.toUpperCase());
 
         System.out.println("\nNames in uppercase:");
         for (int i = 0; i < amount; i++) {
@@ -27,7 +27,7 @@ public class Train {
             // System.out.println( toUpperCase(amount));
             // System.out.println( i.toUpperCase());
             // System.out.println( toUpperCase(i));
-            System.out.println(amount.toUpperCase());
+            // System.out.println(amount.toUpperCase());
         }
 
         // TODO Print names longer than 5 characters

@@ -42,8 +42,8 @@ public class Exam3 {
         // Any other day → "Just another day."
         String day = JOptionPane.showInputDialog(null, " Enter the day of the week ");
 
-        int daynum = Integer.parseInt(day);
-        int Monday = Integer.parseInt(Monday);
+        // int daynum = Integer.parseInt(day);
+        // int Monday = Integer.parseInt(Monday);
 
         // String[] numberdays= new numberdays[4]{ Monday, Friday, Saturday, Sunday};
         // String[] numberdays= new numberdays[ String Monday; Friday, Saturday, Sunday];

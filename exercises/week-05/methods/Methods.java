@@ -1,4 +1,4 @@
-// Unfinished exercise. The while loop is still outside a method.
+// Unfinished exercise. The countdown loop is incomplete.
 
 public class Methods {
     public static void main(String[] args) {
@@ -12,13 +12,12 @@ public class Methods {
         System.out.println();
         printLabTopic();
         printLabTopic();
-    }
 
-    int i = 5;
-
-    while (i < 0) {
-        System.out.print(i + " ");
-        i--;
+        int i = 5;
+        while (i < 0) {
+            System.out.print(i + " ");
+            i--;
+        }
     }
 
     public static void printModuleDetails() {
