@@ -1,9 +1,14 @@
-Ч# Java build files
+# Java build files
 *.class
 *.jar
 *.war
 *.ear
 *.log
+build/
+out/
+target/
+exercises/**/doc/
+exams/**/doc/
 
 # IDE files
 .idea/
@@ -11,8 +16,7 @@
 .vscode/
 *.classpath
 *.project
-*.settings/
+.settings/
 
-# Mac system files
+# macOS metadata
 .DS_Store
-
