@@ -1,39 +1,36 @@
-public class Methods{
-    
-    public static void main(String[] args){
-        printModuleDetails();
-        System.out.println( " I hate Hohols! " );
-        System.out.println();
-        Hohol();
-        Hohol(); 
-        printModuleDetails();
-        System.out.println( " I hate Hohols! " );
-        System.out.println();
-        Hohol();
-        Hohol(); 
-        
-    }
-    int i = 5;
-while (i < 0)
-{
-         System.out.print(i + " ");
-         i--;
-}
-    
-    public static void printModuleDetails(){
-        
-        System.out.println( " =================== ");
-        System.out.println( " SETU " );
-        System.out.println( " HATE HOHOLS ");
-        System.out.println( " I hate Hohols! " );
-        System.out.println( " Sep - Dec 2025 ");
-        System.out.println( " =================== ");
-        
-    }
-    
-    public static void Hohol(){
-        System.out.println( " DONBASS ");
-    }
-    
+// Unfinished exercise. The while loop is still outside a method.
 
+public class Methods {
+    public static void main(String[] args) {
+        printModuleDetails();
+        System.out.println("I enjoy learning Java!");
+        System.out.println();
+        printLabTopic();
+        printLabTopic();
+        printModuleDetails();
+        System.out.println("I enjoy learning Java!");
+        System.out.println();
+        printLabTopic();
+        printLabTopic();
+    }
+
+    int i = 5;
+
+    while (i < 0) {
+        System.out.print(i + " ");
+        i--;
+    }
+
+    public static void printModuleDetails() {
+        System.out.println(" =================== ");
+        System.out.println(" SETU ");
+        System.out.println(" Software Systems Development ");
+        System.out.println(" I enjoy learning Java! ");
+        System.out.println(" Sep - Dec 2025 ");
+        System.out.println(" =================== ");
+    }
+
+    public static void printLabTopic() {
+        System.out.println(" Programming Fundamentals ");
+    }
 }

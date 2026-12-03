@@ -1,9 +1,7 @@
 import java.util.Scanner;
 
-public class Exercise4
-{
-    public static void main(String[] args)
-    {
+public class Exercise4 {
+    public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         int choice;
 
@@ -13,18 +11,17 @@ public class Exercise4
             System.out.println("Enter 1 to see module details");
             System.out.println("Enter 2 to Exit");
             System.out.print("Your choice: ");
-            
+
             choice = input.nextInt();
             System.out.println();
 
             if (choice == 1) {
                 displayModuleDetails();
-            } 
-            else if (choice == 2) {
+            } else if (choice == 2) {
                 System.out.println("Goodbye");
-            } 
-            else {
-                System.out.println("The number you entered is invalid - please choose 1 of the correct options:");
+            } else {
+                System.out.println(
+                        "The number you entered is invalid - please choose 1 of the correct options:");
                 System.out.println();
             }
 
@@ -33,8 +30,7 @@ public class Exercise4
         input.close();
     }
 
-    public static void displayModuleDetails()
-    {
+    public static void displayModuleDetails() {
         System.out.println("---------------------------------");
         System.out.println("SETU");
         System.out.println("B.Sc in Software Systems Development");
@@ -46,4 +42,3 @@ public class Exercise4
         System.out.println();
     }
 }
-

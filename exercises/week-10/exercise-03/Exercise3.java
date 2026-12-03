@@ -2,14 +2,12 @@ import java.util.Scanner;
 import java.util.*;
 import java.util.Arrays;
 
-public class Exercise3
-{
-    public static void main(String[] args)
-    {
+public class Exercise3 {
+    public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 
         String[] names = new String[5];
-        //Arrays.sort(names);
+        // Arrays.sort(names);
 
         System.out.println("Please Enter 5 Names:");
 
@@ -23,6 +21,6 @@ public class Exercise3
         for (String name : names) {
             System.out.println(name.toUpperCase());
         }
-        //Arrays.sort(names);
+        // Arrays.sort(names);
     }
 }

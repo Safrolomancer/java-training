@@ -13,7 +13,5 @@ public class Exercise4 {
         double area = length * width;
 
         System.out.printf("The area of the rectangle is: %.2f\n", area);
-
-
     }
 }

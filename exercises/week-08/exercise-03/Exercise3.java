@@ -1,28 +1,22 @@
 import java.util.Scanner;
 
-public class Exercise3
-{
-    public static void main(String[] args)
-    {
+public class Exercise3 {
+    public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int choice;
 
-        do
-        {
-            
+        do {
+
             System.out.println("Enter a number (1–5): ");
             System.out.println("Enter 0 to Exit: ");
             choice = sc.nextInt();
 
-            while (choice < 0 || choice > 5)   
-            {
+            while (choice < 0 || choice > 5) {
                 System.out.println("Invalid input! Please enter 0–5 only.");
                 choice = sc.nextInt();
             }
 
-            
-            switch(choice)
-            {
+            switch (choice) {
                 case 1:
                     System.out.println("Monday");
                     break;
@@ -41,11 +35,8 @@ public class Exercise3
                 case 0:
                     System.out.println("Goodbye");
                     break;
-                
             }
 
-        } while(choice != 0);
-
+        } while (choice != 0);
     }
 }
-

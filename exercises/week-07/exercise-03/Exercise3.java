@@ -1,9 +1,7 @@
 import java.util.Scanner;
 
-public class Exercise3
-{
-    public static void main(String[] args)
-    {
+public class Exercise3 {
+    public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
         int num1;
@@ -19,17 +17,13 @@ public class Exercise3
         System.out.println("Please enter third number: ");
         num3 = sc.nextInt();
 
-
         int sum = add(num1, num2, num3);
-
 
         System.out.println(num1 + " plus " + num2 + " plus " + num3 + " is " + sum);
     }
 
-
-    public static int add(int a, int b, int c)
-    {
+    public static int add(int a, int b, int c) {
         int answer = a + b + c;
-        return answer; 
+        return answer;
     }
 }

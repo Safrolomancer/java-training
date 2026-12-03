@@ -4,7 +4,6 @@ public class Exercise8 {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 
-        
         System.out.print("Enter the length of the room in metres: ");
         double length = input.nextDouble();
 
@@ -14,6 +13,5 @@ public class Exercise8 {
         double area = length * width;
 
         System.out.printf("The size of carpet needed is: %.1f sq.m\n", area);
-
     }
 }

@@ -1,7 +1,5 @@
-public class Exercise1
-{
-    public static void main(String[] args)
-    {
+public class Exercise1 {
+    public static void main(String[] args) {
         printModuleDetails();
         System.out.println();
         System.out.println("I Love Programming!");
@@ -9,8 +7,7 @@ public class Exercise1
         printModuleDetails();
     }
 
-    public static void printModuleDetails()
-    {
+    public static void printModuleDetails() {
         System.out.println("_______________________");
         System.out.println("SETU");
         System.out.println("B.Sc in Software Systems Development");

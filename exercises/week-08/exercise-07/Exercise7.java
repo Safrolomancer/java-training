@@ -1,14 +1,11 @@
 import java.util.Scanner;
 
-public class Exercise7
-{
-    public static void main(String[] args)
-    {
+public class Exercise7 {
+    public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int choice;
 
-        do
-        {
+        do {
             System.out.println("\n===== TEMPERATURE CONVERTER =====");
             System.out.println("1. Convert Celsius to Fahrenheit");
             System.out.println("2. Convert Fahrenheit to Celsius");
@@ -16,8 +13,7 @@ public class Exercise7
             System.out.print("Enter your choice: ");
             choice = sc.nextInt();
 
-            switch(choice)
-            {
+            switch (choice) {
                 case 1:
                     System.out.print("Enter temperature in Celsius: ");
                     double celsius = sc.nextDouble();
@@ -40,7 +36,6 @@ public class Exercise7
                     System.out.println("Invalid choice! Please enter 1–3.");
             }
 
-        } while(choice != 3);
-
+        } while (choice != 3);
     }
 }

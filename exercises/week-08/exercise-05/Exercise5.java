@@ -1,19 +1,16 @@
 import java.util.Scanner;
 
-public class Exercise5
-{
-    public static void main(String[] args)
-    {
+public class Exercise5 {
+    public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int choice;
 
-        double balance = 100;   
+        double balance = 100;
         int withdrawCount = 0;
         int depositCount = 0;
         int balanceCheckCount = 0;
 
-        do
-        {
+        do {
 
             System.out.println("\nBank Online");
             System.out.println("1. Withdraw");
@@ -24,18 +21,14 @@ public class Exercise5
             System.out.print("\nEnter your choice: ");
             choice = sc.nextInt();
 
-            switch(choice)
-            {
+            switch (choice) {
                 case 1:
                     System.out.print("Enter amount to withdraw: ");
                     double wAmount = sc.nextDouble();
 
-                    if(wAmount > balance)
-                    {
+                    if (wAmount > balance) {
                         System.out.println("Insufficient funds!");
-                    }
-                    else
-                    {
+                    } else {
                         balance -= wAmount;
                         withdrawCount++;
                         System.out.println("Withdrawal successful. New balance = " + balance);
@@ -71,8 +64,6 @@ public class Exercise5
                     System.out.println("Invalid choice! Please enter 1–5.");
             }
 
-        } while(choice != 5);
-
-
+        } while (choice != 5);
     }
 }

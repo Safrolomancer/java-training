@@ -23,7 +23,6 @@ public class Exercise1 {
 
             // TODO: Use a switch statement to handle menu choices
             switch (choice) {
-
                 case 1:
                     // TODO: Prompt the user to enter an integer
                     System.out.print("Enter a number: ");
@@ -71,4 +70,3 @@ public class Exercise1 {
         return n / 2;
     }
 }
-

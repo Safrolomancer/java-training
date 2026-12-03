@@ -19,6 +19,5 @@ public class Exercise12 {
 
         System.out.println("Total number of notes: " + totalNotes);
         System.out.println("Total amount of money: €" + totalAmount);
-
     }
 }

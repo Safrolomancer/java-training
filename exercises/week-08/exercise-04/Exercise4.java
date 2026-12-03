@@ -1,15 +1,12 @@
 import java.util.Scanner;
 
-public class Exercise4
-{
-    public static void main(String[] args)
-    {
+public class Exercise4 {
+    public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int choice;
 
-        do
-        {
-            
+        do {
+
             System.out.println("\n==== MENU ====");
             System.out.println("1. Say Hello");
             System.out.println("2. Calculate Square Root");
@@ -19,8 +16,7 @@ public class Exercise4
 
             choice = sc.nextInt();
 
-            switch(choice)
-            {
+            switch (choice) {
                 case 1:
                     System.out.println("Hello!");
                     break;
@@ -28,7 +24,7 @@ public class Exercise4
                 case 2:
                     System.out.print("Enter a number to find its square root: ");
                     double num = sc.nextDouble();
-                    double sqr = Math.sqrt(num);  
+                    double sqr = Math.sqrt(num);
                     System.out.println("Square Root = " + sqr);
                     break;
 
@@ -48,9 +44,6 @@ public class Exercise4
                     System.out.println("Invalid choice! Please choose 1–4.");
             }
 
-        } while(choice != 4);   
-
-
+        } while (choice != 4);
     }
 }
-

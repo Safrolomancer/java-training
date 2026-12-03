@@ -16,11 +16,8 @@ public class Exercise9 {
 
         double totalCost = area * pricePerSquareMetre;
 
-
         System.out.printf("The size of carpet needed is: %.1f sq m\n", area);
 
-
         System.out.printf("The total cost of the carpet is: %.2f\n", totalCost);
-
     }
 }
